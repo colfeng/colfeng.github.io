@@ -1,6 +1,15 @@
 source: Google Scholar
 last_updated: '2026-11-02'
 papers:
+  iadr:
+    count: 0
+    url: https://scholar.google.com/citations?user=aRXvKmwAAAAJ
+  ldd-rfm:
+    count: 0
+    url: https://scholar.google.com/citations?user=aRXvKmwAAAAJ
+  nlms:
+    count: 0
+    url: https://scholar.google.com/citations?user=aRXvKmwAAAAJ
   amapo:
     count: 1
     url: 'https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aRXvKmwAAAAJ&citation_for_view=aRXvKmwAAAAJ:M3ejUd6NZC8C'
